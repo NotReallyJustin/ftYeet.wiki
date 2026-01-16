@@ -1,4 +1,4 @@
-**Applicable Versions: v1.0**
+**`Applicable Versions: v1.0`**
 
 ## Double Encryption (re-encrypting Serverside)
 * Sometimes, users are dumb and won't send over an encrypted file
