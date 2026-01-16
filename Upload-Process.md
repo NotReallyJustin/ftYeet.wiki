@@ -1,1 +1,1 @@
-**`Applicable Versions: v1.0,`**
+**`Applicable Versions: v1.0`**
