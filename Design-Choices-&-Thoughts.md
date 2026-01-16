@@ -1,5 +1,14 @@
 **Applicable Versions: v1.0**
 
+## Double Encryption (re-encrypting Serverside)
+* Sometimes, users are dumb and won't send over an encrypted file
+* In that case, encrypt them with server's public key. Store the private key somewhere safe and have a seperate process do the encrypting/decrypting stuff.
+* --> if an attacker can get access to the private key stored in some privileged 
+* Zero out the memory if possible bc memory forensics is scary (tbf if they get this far we're already cooked but still confidentiality >>> here)
+* `FtYeet` does not give a damn about latency (ok that's not true - getting DDOS'd is bad), but this very much prioritizes security
+    * You're gonna see a lot of redundant things like "HMACs everywhere" "Double Encryption" "Hash those passwords twice" because I do not trust the end user to properly use `FtYeet`
+* End to End Encryption (if the client chooses to do so) --> worst case, this gets downgraded to the regular ol' encryption that **most** systems should already be doing
+
 ## Supported Ciphers 
 Huge shoutout to `https://soatok.blog/2020/05/13/why-aes-gcm-sucks/` and `https://soatok.blog/2020/07/12/comparison-of-symmetric-encryption-methods/#aes-gcm-vs-chacha20poly1305`
 * `chacha20-poly1305` - This server is probably not running with Hardware Acceleration, so a built-in MAC + constant time processing is good
